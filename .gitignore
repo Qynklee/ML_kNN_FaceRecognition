@@ -1,0 +1,9 @@
+anhtu/
+imgs/
+saved/
+venv/
+*.7z
+*.7z.*
+.vscode/
+models/*.npy
+test/*.npy
